@@ -5,11 +5,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Crishaha-cute"><img alt="GitHub" src="https://img.shields.io/badge/-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://www.facebook.com/gl.manzano"><img alt="Facebook" src="https://img.shields.io/badge/-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
-<a href="https://www.instagram.com/_cr1s.xyz/"><img alt="Instagram" src="https://img.shields.io/badge/-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="https://www.tiktok.com/@_cris.xyz"><img alt="TikTok" src="https://img.shields.io/badge/-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Crishaha-cute&style=flat-square&color=2563eb&label=profile+views" />
+  <a href="https://github.com/Crishaha-cute"><img alt="GitHub" src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white&logoWidth=24" /></a>
+<a href="https://www.facebook.com/gl.manzano"><img alt="Facebook" src="https://img.shields.io/badge/-1877F2?style=flat-square&logo=facebook&logoColor=white&logoWidth=24" /></a>
+<a href="https://www.instagram.com/_cr1s.xyz/"><img alt="Instagram" src="https://img.shields.io/badge/-E4405F?style=flat-square&logo=instagram&logoColor=white&logoWidth=24" /></a>
+<a href="https://www.tiktok.com/@_cris.xyz"><img alt="TikTok" src="https://img.shields.io/badge/-000000?style=flat-square&logo=tiktok&logoColor=white&logoWidth=24" /></a>
 </p>
 
 <br>
@@ -155,10 +154,10 @@ I'm a Computer Science student at **North Eastern Mindanao State University (NEM
 <h2 align="center"><img src="https://api.iconify.design/lucide/send.svg?color=%232563eb" width="26" height="26" align="absmiddle" alt="Contact icon" />&nbsp; Say hi</h2>
 
 <p align="center">
-  <a href="https://github.com/Crishaha-cute"><img alt="GitHub" src="https://img.shields.io/badge/-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://www.facebook.com/gl.manzano"><img alt="Facebook" src="https://img.shields.io/badge/-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
-<a href="https://www.instagram.com/_cr1s.xyz/"><img alt="Instagram" src="https://img.shields.io/badge/-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="https://www.tiktok.com/@_cris.xyz"><img alt="TikTok" src="https://img.shields.io/badge/-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
+  <a href="https://github.com/Crishaha-cute"><img alt="GitHub" src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white&logoWidth=24" /></a>
+<a href="https://www.facebook.com/gl.manzano"><img alt="Facebook" src="https://img.shields.io/badge/-1877F2?style=flat-square&logo=facebook&logoColor=white&logoWidth=24" /></a>
+<a href="https://www.instagram.com/_cr1s.xyz/"><img alt="Instagram" src="https://img.shields.io/badge/-E4405F?style=flat-square&logo=instagram&logoColor=white&logoWidth=24" /></a>
+<a href="https://www.tiktok.com/@_cris.xyz"><img alt="TikTok" src="https://img.shields.io/badge/-000000?style=flat-square&logo=tiktok&logoColor=white&logoWidth=24" /></a>
 </p>
 
 <img alt="Footer banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=100&section=footer" width="100%" />
