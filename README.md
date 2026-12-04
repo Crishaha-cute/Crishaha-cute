@@ -161,7 +161,7 @@ I'm a Computer Science student at **North Eastern Mindanao State University (NEM
   <a href="https://github.com/Crishaha-cute"><img alt="GitHub" src="https://img.shields.io/badge/-181717?style=flat-square&logo=github&logoColor=white&logoWidth=24" /></a>
 <a href="https://www.facebook.com/gl.manzano"><img alt="Facebook" src="https://img.shields.io/badge/-1877F2?style=flat-square&logo=facebook&logoColor=white&logoWidth=24" /></a>
 <a href="https://www.instagram.com/_cr1s.xyz/"><img alt="Instagram" src="https://img.shields.io/badge/-E4405F?style=flat-square&logo=instagram&logoColor=white&logoWidth=24" /></a>
-<a href="https://www.tiktok.com/@_cris.xyz"><img alt="TikTok" src="https://img.shields.io/badge/-000000?style=flat-square&logo=tiktok&logoColor=white&logoWidth=24" /></a>
+
 </p>
 
 <img alt="Japanese-style footer with sea waves, a red sun and falling cherry blossoms" src="./profile/footer.svg" width="100%" />
