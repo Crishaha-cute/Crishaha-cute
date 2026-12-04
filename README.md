@@ -5,6 +5,9 @@
 </p>
 
 <p align="center">
+  <a href="https://www.facebook.com/gl.manzano"><img alt="Facebook" src="https://img.shields.io/badge/Facebook-Profile-1877F2?style=flat-square&logo=facebook&logoColor=white" /></a>
+  <a href="https://www.instagram.com/_cr1s.xyz/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-Profile-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
+  <a href="https://www.tiktok.com/@_cris.xyz"><img alt="TikTok" src="https://img.shields.io/badge/TikTok-Profile-000000?style=flat-square&logo=tiktok&logoColor=white" /></a>
   <a href="https://github.com/Crishaha-cute"><img alt="GitHub-Crishaha-cute" src="https://img.shields.io/badge/GitHub-Crishaha--cute-181717?style=flat-square&logo=github&logoColor=white" /></a>
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Crishaha-cute&style=flat-square&color=2563eb&label=profile+views" />
 </p>
@@ -144,6 +147,9 @@ I'm a Computer Science student at **North Eastern Mindanao State University (NEM
 </p>
 
 <p align="center">
+  <a href="https://www.facebook.com/gl.manzano"><img alt="Facebook" src="https://img.shields.io/badge/Facebook-Profile-1877F2?style=flat-square&logo=facebook&logoColor=white" /></a>
+  <a href="https://www.instagram.com/_cr1s.xyz/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-Profile-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
+  <a href="https://www.tiktok.com/@_cris.xyz"><img alt="TikTok" src="https://img.shields.io/badge/TikTok-Profile-000000?style=flat-square&logo=tiktok&logoColor=white" /></a>
   <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=Crishaha-cute&theme=transparent&hide_border=true" />
 </p>
 
