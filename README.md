@@ -1,4 +1,4 @@
-<img alt="Header banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=170&section=header&text=Cris%20Manzano&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=CS%20student%20%C2%B7%20web%20developer%20%C2%B7%20AI%20tinkerer&descAlignY=60&descSize=16" width="100%" />
+<img alt="Cris Manzano, CS student, web developer and AI tinkerer, beneath a red torii gate and a full moon" src="./profile/header.svg" width="100%" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=2563EB&center=true&vCenter=true&width=480&lines=Building+things+with+React+%26+Laravel;Experimenting+with+RAG+and+Gemini;Studying+CS+at+NEMSU" alt="typing intro" />
