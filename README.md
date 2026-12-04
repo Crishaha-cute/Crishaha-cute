@@ -1,108 +1,103 @@
-
-<h1 align="center">Hi, I'm Cris Manzano 👋</h1>
-
-<h3 align="center">Aspiring Web Developer | Computer Science Student</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=170&section=header&text=Cris%20Manzano&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=CS%20student%20%C2%B7%20web%20developer%20%C2%B7%20AI%20tinkerer&descAlignY=60&descSize=16" width="100%" />
 
 <p align="center">
-  Building web applications, exploring AI technologies, and turning ideas into practical software solutions.
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=2563EB&center=true&vCenter=true&width=480&lines=Building+things+with+React+%26+Laravel;Experimenting+with+RAG+and+Gemini;Studying+CS+at+NEMSU" alt="typing intro" />
 </p>
 
 <p align="center">
-  <a href="https://crismanzano.dev">
-    <img src="https://img.shields.io/badge/Portfolio-crismanzano.dev-181717?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="https://github.com/Crishaha-cute">
-    <img src="https://img.shields.io/badge/GitHub-Crishaha--cute-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+  <a href="https://crismanzano.dev"><img src="https://img.shields.io/badge/Portfolio-crismanzano.dev-2563eb?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://github.com/Crishaha-cute"><img src="https://img.shields.io/badge/GitHub-Crishaha--cute-181717?style=flat-square&logo=github&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Crishaha-cute&style=flat-square&color=2563eb&label=profile+views" />
 </p>
 
----
+<br>
 
-## 👨‍💻 About Me
+## About
 
-- 🎓 Computer Science student at North Eastern Mindanao State University (NEMSU).
-- 💻 Interested in Web Development and Software Engineering.
-- 🤖 Exploring Artificial Intelligence, RAG, and AI API Integration.
-- 🌱 Continuously learning new technologies and improving my skills.
-- 🚀 Passionate about building useful and accessible software applications.
+I'm a Computer Science student at **North Eastern Mindanao State University (NEMSU)**. I mostly build web apps, and lately I've been spending a lot of time wiring AI APIs into things to see what's actually useful versus what's just a demo.
 
----
+- 🎓 &nbsp;Studying CS at NEMSU
+- 🌐 &nbsp;Web development and general software engineering
+- 🧠 &nbsp;Playing with RAG, embeddings, and the Gemini API
+- 📚 &nbsp;Currently building **LearnMate AI**, including teacher and classroom features
 
-## 🛠️ Tech Stack & Tools
+<br>
 
-### 💻 Programming Languages
+## Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,java" />
-</p>
+**Languages**
 
-### 🎨 Frontend Development
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,java&perline=7" />
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,bootstrap" />
-</p>
+**Frontend**
 
-### ⚙️ Backend Development
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,bootstrap,figma&perline=7" />
 
-<p>
-  <img src="https://skillicons.dev/icons?i=laravel,fastapi,nodejs" />
-</p>
+**Backend**
 
-### 🗄️ Databases & Backend Services
+<img src="https://skillicons.dev/icons?i=laravel,fastapi,nodejs,express&perline=7" />
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,firebase" />
-</p>
+**Databases and services**
 
-### 🤖 AI & Machine Learning
+<img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,firebase&perline=7" />
 
-<p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
-  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-</p>
+**AI / ML**
 
-### 🔧 Development Tools & Design
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch&perline=7" />
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+<img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white" />
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,canva" />
-</p>
+**Tools and deployment**
 
-### ☁️ Deployment & Cloud Platforms
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel,cloudflare,aws,linux&perline=9" />
+<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
+<img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" />
 
-<p>
-  <img src="https://skillicons.dev/icons?i=vercel,docker,cloudflare,aws" />
-  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
-  <img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" />
-</p>
+<br>
 
----
+## Projects
 
-## 🚀 Featured Projects
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📚 LearnMate AI</h3>
+      <p>A study platform with AI-generated quizzes, flashcards and learning materials, plus virtual pets for motivation and classrooms where teachers and students work together.</p>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 Cris AI</h3>
+      <p>A chatbot about me that uses retrieval-augmented generation, so answers come from my own documents instead of guesses.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white" />
+      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📝 QuiziFy</h3>
+      <p>Quiz app that generates questions automatically and tracks how your learning is progressing over time.</p>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
+      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>💼 JobInsightsAI</h3>
+      <p>Compares candidates against job postings using semantic matching and structured preferences, then shows how well they fit.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+    </td>
+  </tr>
+</table>
 
-### 📚 LearnMate AI
-An AI-powered learning platform designed to make studying more interactive through AI-generated quizzes, flashcards, learning materials, virtual pets, and teacher-student classrooms.
+<br>
 
-**Technologies:** React, TypeScript, Laravel, MySQL, Gemini AI
-
-### 🤖 Cris AI
-A personal AI chatbot powered by Retrieval-Augmented Generation (RAG), allowing it to retrieve relevant information and generate contextual responses.
-
-**Technologies:** Python, FastAPI, Gemini API, FAISS, Sentence Transformers
-
-### 📝 QuiziFy
-An AI-powered quiz application featuring interactive assessments, automated question generation, and learning progress tracking.
-
-**Technologies:** React, Supabase, Gemini API
-
-### 💼 JobInsightsAI
-A job matching application that analyzes compatibility between candidates and job opportunities using semantic matching and structured preferences.
-
-**Technologies:** Python, Streamlit
-
----
-
-## 📊 GitHub Statistics
+## GitHub stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Crishaha-cute&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
@@ -113,21 +108,13 @@ A job matching application that analyzes compatibility between candidates and jo
   <img src="https://streak-stats.demolab.com?user=Crishaha-cute&theme=transparent&hide_border=true" />
 </p>
 
----
+<br>
 
-## 🤝 Connect With Me
-
-<p align="center">
-  <a href="https://crismanzano.dev">
-    <img src="https://img.shields.io/badge/Website-crismanzano.dev-181717?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="https://github.com/Crishaha-cute">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
----
+## Say hi
 
 <p align="center">
-  <i>"Always learning, building, and improving."</i> 🚀
+  <a href="https://crismanzano.dev"><img src="https://img.shields.io/badge/Website-crismanzano.dev-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://github.com/Crishaha-cute"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=100&section=footer" width="100%" />
