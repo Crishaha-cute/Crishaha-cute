@@ -96,27 +96,18 @@ I'm a Computer Science student at **North Eastern Mindanao State University (NEM
       <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <h3>🤖 Cris AI</h3>
-      <p>A chatbot about me that uses retrieval-augmented generation, so answers come from my own documents instead of guesses.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-      <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white" />
-      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+      <h3>🏪 Tindahan Tabi</h3>
+      <p><i>Description coming soon.</i></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📝 QuiziFy</h3>
-      <p>Quiz app that generates questions automatically and tracks how your learning is progressing over time.</p>
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
-      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+      <h3>👁️ Sightline</h3>
+      <p><i>Description coming soon.</i></p>
     </td>
     <td width="50%" valign="top">
-      <h3>💼 JobInsightsAI</h3>
-      <p>Compares candidates against job postings using semantic matching and structured preferences, then shows how well they fit.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+      <h3>🗡️ Dungeon Zero</h3>
+      <p><i>Description coming soon.</i></p>
     </td>
   </tr>
 </table>
