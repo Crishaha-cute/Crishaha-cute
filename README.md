@@ -140,8 +140,8 @@ I'm a Computer Science student at **North Eastern Mindanao State University (NEM
 <h2 align="center"><img src="https://api.iconify.design/simple-icons/github.svg?color=%232563eb" width="26" height="26" align="absmiddle" alt="GitHub icon" />&nbsp; GitHub stats</h2>
 
 <p align="center">
-  <img alt="GitHub stats" height="165" src="https://github-readme-stats.vercel.app/api?username=Crishaha-cute&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
-  <img alt="Top languages" height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Crishaha-cute&layout=compact&theme=transparent&hide_border=true" />
+  <img alt="GitHub stats" height="165" src="./profile/stats.svg" />
+  <img alt="Top languages" height="165" src="./profile/top-langs.svg" />
 </p>
 
 <p align="center">
