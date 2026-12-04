@@ -27,37 +27,57 @@ I'm a Computer Science student at **North Eastern Mindanao State University (NEM
 
 <p align="center"><b>Languages</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,java&perline=7" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,java,c,cpp,bash&perline=10" />
 </p>
 
 <p align="center"><b>Frontend</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,bootstrap,figma&perline=7" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,redux,tailwind,bootstrap,sass,materialui,jquery,figma&perline=10" />
 </p>
 
-<p align="center"><b>Backend</b></p>
+<p align="center"><b>Backend and APIs</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=laravel,fastapi,nodejs,express&perline=7" />
+  <img src="https://skillicons.dev/icons?i=laravel,fastapi,flask,django,nodejs,express,graphql&perline=7" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
 </p>
 
 <p align="center"><b>Databases and services</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,firebase&perline=7" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb,redis,supabase,firebase,prisma&perline=8" />
 </p>
 
 <p align="center"><b>AI / ML</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch&perline=7" />
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv&perline=3" />
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
   <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
   <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
 </p>
 
-<p align="center"><b>Tools and deployment</b></p>
+<p align="center"><b>Tools, testing and workflow</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel,cloudflare,aws,linux&perline=9" />
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,postman,npm,yarn,jest,vitest,notion,jira,linux,vim&perline=13" />
+</p>
+
+<p align="center"><b>Deployment and cloud</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vercel,netlify,docker,nginx,githubactions,cloudflare,aws&perline=7" />
   <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
   <img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" />
+</p>
+
+<p align="center"><b>Concepts</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/REST%20APIs-0F172A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OOP-2563eb?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MVC-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Agile-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git%20Flow-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
 
 <br>
