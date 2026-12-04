@@ -12,7 +12,7 @@
 
 <br>
 
-## About
+<h2 align="center">About</h2>
 
 I'm a Computer Science student at **North Eastern Mindanao State University (NEMSU)**. I mostly build web apps, and lately I've been spending a lot of time wiring AI APIs into things to see what's actually useful versus what's just a demo.
 
@@ -23,40 +23,46 @@ I'm a Computer Science student at **North Eastern Mindanao State University (NEM
 
 <br>
 
-## Stack
+<h2 align="center">Stack</h2>
 
-**Languages**
+<p align="center"><b>Languages</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,java&perline=7" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,java&perline=7" />
+<p align="center"><b>Frontend</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,bootstrap,figma&perline=7" />
+</p>
 
-**Frontend**
+<p align="center"><b>Backend</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=laravel,fastapi,nodejs,express&perline=7" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,bootstrap,figma&perline=7" />
+<p align="center"><b>Databases and services</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,firebase&perline=7" />
+</p>
 
-**Backend**
+<p align="center"><b>AI / ML</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch&perline=7" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=laravel,fastapi,nodejs,express&perline=7" />
-
-**Databases and services**
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,firebase&perline=7" />
-
-**AI / ML**
-
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch&perline=7" />
-<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-<img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white" />
-
-**Tools and deployment**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel,cloudflare,aws,linux&perline=9" />
-<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
-<img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" />
+<p align="center"><b>Tools and deployment</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel,cloudflare,aws,linux&perline=9" />
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
+  <img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" />
+</p>
 
 <br>
 
-## Projects
+<h2 align="center">Projects</h2>
 
 <table>
   <tr>
@@ -97,7 +103,7 @@ I'm a Computer Science student at **North Eastern Mindanao State University (NEM
 
 <br>
 
-## GitHub stats
+<h2 align="center">GitHub stats</h2>
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Crishaha-cute&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
@@ -110,7 +116,7 @@ I'm a Computer Science student at **North Eastern Mindanao State University (NEM
 
 <br>
 
-## Say hi
+<h2 align="center">Say hi</h2>
 
 <p align="center">
   <a href="https://crismanzano.dev"><img src="https://img.shields.io/badge/Website-crismanzano.dev-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
