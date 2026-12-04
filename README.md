@@ -151,6 +151,18 @@ I'm a Computer Science student at **North Eastern Mindanao State University (NEM
 
 <br>
 
+<h2 align="center"><img src="https://api.iconify.design/lucide/activity.svg?color=%232563eb" width="26" height="26" align="absmiddle" alt="Contributions icon" />&nbsp; Contributions</h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Crishaha-cute/Crishaha-cute/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Crishaha-cute/Crishaha-cute/output/github-snake.svg" />
+    <img alt="Snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/Crishaha-cute/Crishaha-cute/output/github-snake.svg" />
+  </picture>
+</p>
+
+<br>
+
 <h2 align="center"><img src="https://api.iconify.design/lucide/send.svg?color=%232563eb" width="26" height="26" align="absmiddle" alt="Contact icon" />&nbsp; Say hi</h2>
 
 <p align="center">
