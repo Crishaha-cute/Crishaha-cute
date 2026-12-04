@@ -172,4 +172,4 @@ I'm a Computer Science student at **North Eastern Mindanao State University (NEM
 <a href="https://www.tiktok.com/@_cris.xyz"><img alt="TikTok" src="https://img.shields.io/badge/-000000?style=flat-square&logo=tiktok&logoColor=white&logoWidth=24" /></a>
 </p>
 
-<img alt="Footer banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=100&section=footer" width="100%" />
+<img alt="Japanese-style footer with sea waves, a red sun and falling cherry blossoms" src="./profile/footer.svg" width="100%" />
