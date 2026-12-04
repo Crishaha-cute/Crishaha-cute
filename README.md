@@ -28,45 +28,40 @@ I'm a Computer Science student at **North Eastern Mindanao State University (NEM
 
 <p align="center"><b>Languages</b></p>
 <p align="center">
-  <img alt="Tech icons: html, css, js, ts, php, python, java, c, cpp, bash" src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,java,c,cpp,bash&perline=10" />
+  <img alt="html, css, js, ts, php, python, java" src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,java&perline=7" />
 </p>
 
 <p align="center"><b>Frontend</b></p>
 <p align="center">
-  <img alt="Tech icons: react, nextjs, vite, redux, tailwind, bootstrap, sass, materialui, jquery, figma" src="https://skillicons.dev/icons?i=react,nextjs,vite,redux,tailwind,bootstrap,sass,materialui,jquery,figma&perline=10" />
+  <img alt="react, vite, tailwind, bootstrap, threejs" src="https://skillicons.dev/icons?i=react,vite,tailwind,bootstrap,threejs&perline=5" />
 </p>
 
-<p align="center"><b>Backend and APIs</b></p>
+<p align="center"><b>Backend</b></p>
 <p align="center">
-  <img alt="Tech icons: laravel, fastapi, flask, django, nodejs, express, graphql" src="https://skillicons.dev/icons?i=laravel,fastapi,flask,django,nodejs,express,graphql&perline=7" />
-  <img alt="JWT" src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+  <img alt="laravel, nodejs, express, fastapi" src="https://skillicons.dev/icons?i=laravel,nodejs,express,fastapi&perline=4" />
 </p>
 
-<p align="center"><b>Databases and services</b></p>
+<p align="center"><b>Databases &amp; Services</b></p>
 <p align="center">
-  <img alt="Tech icons: mysql, postgres, sqlite, mongodb, redis, supabase, firebase, prisma" src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb,redis,supabase,firebase,prisma&perline=8" />
+  <img alt="mysql, postgres, sqlite, supabase, firebase" src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,supabase,firebase&perline=5" />
 </p>
 
-<p align="center"><b>AI / ML</b></p>
+<p align="center"><b>AI &amp; Machine Learning</b></p>
 <p align="center">
-  <img alt="Tech icons: tensorflow, pytorch, opencv" src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv&perline=3" />
+  <img alt="tensorflow, pytorch" src="https://skillicons.dev/icons?i=tensorflow,pytorch&perline=2" />
   <img alt="Gemini" src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
   <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-  <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
   <img alt="FAISS" src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white" />
-  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
 </p>
 
-<p align="center"><b>Tools, testing and workflow</b></p>
+<p align="center"><b>Tools &amp; Design</b></p>
 <p align="center">
-  <img alt="Tech icons: git, github, gitlab, vscode, postman, npm, yarn, jest, vitest, notion, jira, linux, vim" src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,postman,npm,yarn,jest,vitest,notion,jira,linux,vim&perline=13" />
+  <img alt="git, github, githubactions, vscode, postman, figma, canva" src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,postman,figma,canva&perline=7" />
 </p>
 
-<p align="center"><b>Deployment and cloud</b></p>
+<p align="center"><b>Deployment &amp; Cloud</b></p>
 <p align="center">
-  <img alt="Tech icons: vercel, netlify, docker, nginx, githubactions, cloudflare, aws" src="https://skillicons.dev/icons?i=vercel,netlify,docker,nginx,githubactions,cloudflare,aws&perline=7" />
+  <img alt="vercel, cloudflare, aws, docker" src="https://skillicons.dev/icons?i=vercel,cloudflare,aws,docker&perline=4" />
   <img alt="Render" src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
   <img alt="Railway" src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" />
 </p>
@@ -74,11 +69,8 @@ I'm a Computer Science student at **North Eastern Mindanao State University (NEM
 <p align="center"><b>Concepts</b></p>
 <p align="center">
   <img alt="REST APIs" src="https://img.shields.io/badge/REST%20APIs-0F172A?style=for-the-badge" />
-  <img alt="OOP" src="https://img.shields.io/badge/OOP-2563eb?style=for-the-badge" />
-  <img alt="MVC" src="https://img.shields.io/badge/MVC-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
+  <img alt="API Integration" src="https://img.shields.io/badge/API%20Integration-2563eb?style=for-the-badge" />
   <img alt="RAG" src="https://img.shields.io/badge/RAG-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
-  <img alt="Agile" src="https://img.shields.io/badge/Agile-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
-  <img alt="Git Flow" src="https://img.shields.io/badge/Git%20Flow-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
 
 <br>
